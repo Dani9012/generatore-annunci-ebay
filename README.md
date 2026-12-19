@@ -120,6 +120,4 @@ Serve un PC con <b>Windows 10 o Windows 11 (64-bit)</b> e una connessione intern
 
 Vuoi ricevere maggiori informazioni, vedere il **video di prova reale** o richiedere il pacchetto completo? Scrivimi direttamente qui:
 
-* **Telegram:** `@TUO_USERNAME_TELEGRAM`
-* **Email:** `tuaemail@esempio.com`
-* **Facebook / LinkedIn:** `Inserisci qui il link al tuo profilo`
+* **Email:** `gemipro9900@gmail.com`
